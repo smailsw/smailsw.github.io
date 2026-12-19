@@ -3,49 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ismail Assoualma, full-stack developer in Morocco. Transport data at TrajetMaroc, AI agent tooling at SlimAgent and hands-on experiments at RawBench.">
-<title>Ismail Assoualma — TrajetMaroc, SlimAgent and RawBench</title>
+<meta name="description" content="Ismail Assoualma, full-stack developer in Morocco. An interactive tour of SlimAgent, RawBench and TrajetMaroc.">
+<title>Ismail Assoualma · Tools for the third agent</title>
+<link rel="preload" href="ArchivoBlack-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="#top"><img width="42" height="42" src="ismail.jpg" alt="">Ismail Assoualma</a>
-<nav aria-label="Main"><a href="#trajetmaroc">TrajetMaroc</a><a href="#experiment">SlimAgent</a><a href="#rawbench">RawBench</a><a href="https://github.com/smailsw">GitHub ↗</a></nav></header>
+<header class="wrap"><a class="brand" href="#top"><img width="50" height="50" src="ismail.jpg" alt="">Ismail Assoualma</a>
+<nav aria-label="Main"><a href="#workflow">How I work</a><a href="https://github.com/smailsw">GitHub ↗</a><a href="https://www.youtube.com/@rawbench">YouTube ↗</a></nav></header>
 <main id="top">
-<section id="trajetmaroc">
-<small>Full-stack developer &nbsp; / &nbsp; Morocco</small>
-<h1>Six tickets to <em>Casablanca.</em></h1>
-<a class="ticket" href="https://www.trajetmaroc.ma/en/trajet/aeroport-mohammed-v-vers-casa-port"><img src="taxi.svg" alt="TrajetMaroc · Six passengers. One grand taxi. Explore the airport route."></a>
-<div class="story">
+<div class="wrap cover">
 <div>
-<h2>One friend misses the flight.</h2>
-<p>Six train tickets or one grand taxi? Both estimates start at 300 MAD. Now move the slider to five. Only one total changes.</p>
-<p><a href="https://www.trajetmaroc.ma/en">TrajetMaroc</a> helps people find a ride in Morocco, where to board and what to pay. The detail a price scraper can miss is the unit. The train fare is <em>per person</em>. This grand taxi fare is <em>per journey</em>.</p>
+<small>Full-stack developer in Morocco</small>
+<h1>The third<br>agent gets<br><em>a script.</em></h1>
+<p>My favorite part of working with AI? Catching an expensive model doing a job that belongs in a <i>for</i> loop.</p>
+<a class="jump" href="#experiment">Start with the token bill ↓</a>
 </div>
-<div class="fare">
-<div class="passengers"><label for="people">Passengers</label><output id="party" for="people">6</output></div>
-<input id="people" type="range" min="1" max="6" step="1" value="6" disabled>
-<div aria-live="polite">
-<p>Train <b id="tickets">300 MAD</b><span id="formula">6 × 50 MAD per person</span></p>
-<p>Grand taxi <b>300 MAD</b><span>One flat fare per journey</span></p>
+<div class="machine" role="group" aria-label="Choose a project, then open it on the screen">
+<input type="radio" name="project" id="slim" checked>
+<input type="radio" name="project" id="video">
+<input type="radio" name="project" id="ride">
+<div class="keys">
+<label for="slim">SlimAgent</label><label for="video">RawBench</label><label for="ride">TrajetMaroc</label>
 </div>
-<a href="https://www.trajetmaroc.ma/en/trajet/aeroport-mohammed-v-vers-casa-port">See the source route ↗</a>
+<div class="display" aria-live="polite">
+<div class="bot" aria-hidden="true"><i></i><i></i></div>
+<a href="#experiment">Copy all those rows?<b>Send two numbers ↓</b></a>
+<a href="#rawbench">A 3× token gap?<b>Check the replay ↓</b></a>
+<a href="#trajetmaroc">One friend short?<b>Reprice the ride ↓</b></a>
 </div>
 </div>
-<p class="caption">Example using indicative Mohammed V Airport fares and assuming one six-seat grand taxi. Drop-off points differ. Confirm capacity and prices at the airport.</p>
-<h3>Before a fare goes live</h3>
-<p>An agent extracts fares from public listings. Code standardizes the amounts and units, then checks each quote against the route and direction. A human reviews proposed changes before they go live.</p>
-<div class="growth"><p>Google Search Console recorded a jump from <b>788 to 1,567 clicks</b> (Nov 19–Dec 2 vs. Dec 3–16, 2026).</p>
-<details id="outlook"><summary>What to expect next</summary>
-<p>The weekly click totals on Dec 3–9 and Dec 10–16 were close. At that pace, expect about 1,600 clicks for Dec 17–30, 2026, assuming similar search demand and visibility.</p></details></div>
-<a class="button" href="https://www.trajetmaroc.ma/en">Find a route on TrajetMaroc ↗</a>
-</section>
+</div>
 <section id="experiment">
-<small>Open source &nbsp; / &nbsp; Python</small>
-<h2>SlimAgent</h2>
-<p>On a fare page, two missing words can be expensive. In an AI prompt, the expensive part is often what gets repeated.</p>
-<p>If a model picks two records out of a hundred, it can reply with <code>2</code> and <code>4</code>. Python has the originals. Compact inputs and short replies used <b>40% fewer billed tokens</b> overall than minified JSON in five synthetic filtering tasks.</p>
-<details class="example"><summary>Compare token use and accuracy by model</summary>
-<div class="panel">
+<div class="wrap split">
+<div>
+<small>01 &nbsp; / &nbsp; SlimAgent &nbsp; · &nbsp; Open source</small>
+<h2>Python already<br>has the rows.</h2>
+<p>Ask a model to pick two rows from a hundred and it might politely type both back to you. Every field. Every comma. On your bill.</p>
+<p><a href="https://github.com/smailsw/slimagent">SlimAgent</a> packs the input so the model can just say <code>[2, 4]</code>. Python fills in the rest.</p>
+<p>Across four models and five synthetic tasks, that used <b>40% fewer billed tokens</b> overall. Try log triage with Flash Lite. A cheaper mistake is still a mistake.</p>
+<div class="links"><a href="https://github.com/smailsw/slimagent/blob/main/examples/quickstart.py">Try it offline ↗</a><a href="https://github.com/smailsw/slimagent/blob/main/METHODOLOGY.md#5-end-to-end-validation">Method ↗</a></div>
+</div>
+<div class="receipt">
+<small>Change the model or task</small>
 <div class="controls">
 <label>Model<select id="model"><option value="0">gemini-3.5-flash-lite</option><option value="1">gemini-3.8-flash</option><option value="2">gpt-6-luna</option><option value="3">gpt-6.1-terra</option></select></label>
 <label>Filtering task<select id="task"><option value="0">All five tasks</option><option value="1">Log triage</option><option value="2">Nested orders</option><option value="3">Products without UUIDs</option><option value="4">Service graph</option><option value="5">User filter</option></select></label>
@@ -57,38 +57,69 @@
 </div>
 <a id="source" href="https://github.com/smailsw/slimagent/blob/main/benchmarks/results/2026-12-19_gemini_gemini-3.5-flash-lite.md">See these runs ↗</a>
 <noscript><p>JavaScript is off. The chart shows Gemini Flash Lite across all five tasks. The full results are linked below.</p></noscript>
+
+<p class="caption">Three runs per task. An exact match means every expected row and no extras. Totals include input, output and thinking tokens.</p>
 </div>
-<p class="caption">Five synthetic datasets, three trials per task. Counts include input, output and thinking tokens. An exact match means every expected record and no extras. Savings will vary with your data.</p>
-</details>
-<div class="links"><a href="https://github.com/smailsw/slimagent">Get SlimAgent ↗</a><a href="https://github.com/smailsw/slimagent/blob/main/METHODOLOGY.md#5-end-to-end-validation">Read the methodology ↗</a></div>
+</div>
 </section>
-<section id="rawbench">
-<small>YouTube &nbsp; / &nbsp; Experiments</small>
-<h2>RawBench</h2>
-<p>One MCP test showed a 3× gap in token use. Across four runs, the gap disappeared. On <a href="https://www.youtube.com/@rawbench">RawBench</a>, the setup, code and mistakes all make the cut.</p>
-<a class="episode" href="https://www.youtube.com/watch?v=-xjdjWtSGOY"><span>MCP</span>The 3× MCP token gap that disappeared on repeat runs<b aria-hidden="true">↗</b></a>
+<section id="rawbench" class="wrap">
+<small>02 &nbsp; / &nbsp; RawBench &nbsp; · &nbsp; YouTube</small>
+<div class="broadcast">
+<div>
+<h2>Great thumbnail.<br><em>Shame about run four.</em></h2>
+<p>One MCP test showed a 3× gap in token use. By the fourth run it was gone. The video went up anyway.</p>
+<a class="jump" href="https://www.youtube.com/watch?v=-xjdjWtSGOY">Watch the gap disappear ↗</a>
+</div>
+<a class="monitor" href="https://www.youtube.com/@rawbench"><img src="studio.svg" width="860" height="380" alt="Watch RawBench on YouTube"></a>
+</div>
 <a class="episode" href="https://www.youtube.com/watch?v=FmIE9HJAS7g"><span>Local models</span>Why Claude Code only saw 4K tokens with Ollama<b aria-hidden="true">↗</b></a>
 <a class="episode" href="https://www.youtube.com/watch?v=_aauar91em0"><span>OpenClaw</span>Three OpenClaw settings worth checking<b aria-hidden="true">↗</b></a>
 <a class="episode" href="https://www.youtube.com/watch?v=a6RB6Fmw9wI"><span>Git</span>Keeping parallel coding agents off the same branch<b aria-hidden="true">↗</b></a>
-<div id="tools" class="two">
-<article><h3>OpenClaw Local Shield</h3><p>Check which folders and ports a local agent can reach.</p><a href="https://github.com/RawBench/openclaw-local-shield">Inspect the checks ↗</a></article>
-<article><h3>Claude Ollama Doctor</h3><p>Check context limits, GPU residency and tool support before a local run.</p><a href="https://github.com/RawBench/claude-ollama-doctor">Open the diagnostic tool ↗</a></article>
-</div></section>
-<section id="workflow">
-<small>Behind the projects</small>
-<h2>What carries over?</h2>
-<p>Every project starts with two questions. What would make this a bad idea? And which parts already exist in another repo?</p>
-<details><summary>How research becomes tested code</summary>
-<div class="steps">
-<article><small>Learn</small><h3>Trace one request.</h3><p>If the architecture is new to me, I ask AI to follow one click through the system. Show me the files, the data and the first place it could fail.</p></article>
-<article><small>Plan</small><h3>Define what has to pass.</h3><p>I ask a frontier model for a detailed plan. Each phase names the code I can reuse, the smallest change and a test that proves it works.</p></article>
-<article><small>Build</small><h3>Hand off one phase.</h3><p>Other models implement the plan, one piece at a time. For a bug fix, I want the failing test first. I check the result before moving on.</p></article>
-<article><small>Reuse</small><h3>Build for the next project.</h3><p>If agents keep doing the same predictable work, I turn it into a shared script. The next project can call it on day one.</p></article>
+
+<div id="tools" class="links">Tools from the show <a href="https://github.com/RawBench/openclaw-local-shield">OpenClaw Local Shield ↗</a><a href="https://github.com/RawBench/claude-ollama-doctor">Claude Ollama Doctor ↗</a></div>
+</section>
+<section id="trajetmaroc">
+<div class="wrap">
+<small>03 &nbsp; / &nbsp; TrajetMaroc &nbsp; · &nbsp; Morocco</small>
+<div class="split">
+<div>
+<h2>Six tickets.<br>Five friends.</h2>
+<p>At Casablanca’s Mohammed V Airport, six train tickets and one grand taxi both come to 300 MAD in this example. Then someone misses the flight.</p>
+<p><b>Slide down to five.</b> The difference is two words a scraper can easily lose. <i>Per person</i> or <i>per journey</i>?</p>
+<p>For <a href="https://www.trajetmaroc.ma/en">TrajetMaroc</a>, an agent finds fares in public listings. Scripts clean the data and check the route, direction and unit. A person reviews each change before it goes live.</p>
+<details id="outlook"><summary>Did it catch on in Google Search?</summary>
+<p>Google Search clicks nearly doubled from <b>788</b> (Nov 19–Dec 2) to <b>1,567</b> (Dec 3–16, 2026). Clicks can include repeat visitors.</p>
+<p>At the December pace, that would be about <b>1,600 clicks</b> for Dec 17–30, 2026 if visibility and demand held steady.</p></details>
 </div>
-</details>
-<details><summary>Try the prompt I’d use to learn a new codebase</summary><blockquote>Trace one real request through this project. Show me only the files I need for this change. Where does the data enter, where does it change, and where is it saved? Point to an existing feature I can reuse. Then ask me one question that checks whether I understand the trade-off.</blockquote></details>
-<details class="example"><summary>Try an example · Which feature should I build first?</summary>
-<p>Imagine we’re building a research tool. Users want price alerts, I can ship an export quickly, and I already have code for saving quotes. Move the sliders to decide what gets built first. The scores are illustrative.</p>
+<div class="stub">
+<a class="ticket" href="https://www.trajetmaroc.ma/en/trajet/aeroport-mohammed-v-vers-casa-port"><img src="taxi.svg" alt="TrajetMaroc · Six passengers. One grand taxi. Explore the airport route."></a>
+<div class="fare">
+<div class="passengers"><label for="people">Passengers</label><output id="party" for="people">6</output></div>
+<input id="people" type="range" min="1" max="6" step="1" value="6" disabled>
+<div aria-live="polite">
+<p>Train <b id="tickets">300 MAD</b><span id="formula">6 × 50 MAD per person</span></p>
+<p>Grand taxi <b>300 MAD</b><span>One flat fare per journey</span></p>
+</div>
+<a href="https://www.trajetmaroc.ma/en/trajet/aeroport-mohammed-v-vers-casa-port">See the source route ↗</a>
+
+<p class="caption">Indicative fares with different drop-offs. Confirm the price and six-seat capacity at the airport.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="workflow" class="wrap">
+<small>Back at the keyboard</small>
+<h2>What earns a script?</h2>
+<div class="split closing">
+<div>
+<p>Three requests for a research tool. Everyone wants price alerts. An export is quick to ship. And the code to save quotes is sitting in another repo.</p>
+<p><b>Change the weights.</b> Once there’s a winner, I give an agent one more job. Find the evidence that would change my mind.</p>
+<details><summary>How the models split the work</summary>
+<p>First, an agent hunts for evidence against the favorite and saves the exact passages. A frontier model maps the work into phases, starting with code I can reuse.</p>
+<p>Other models implement one phase at a time. For a bug fix, the test has to fail before the patch and pass after it. Predictable chores become scripts shared across projects.</p></details>
+<details><summary>My shortcut into an unfamiliar codebase</summary><blockquote>“Trace one click all the way to the database. Show me only the files this change touches. Where could it fail? What can we reuse? Then quiz me on the trade-off.”</blockquote></details>
+</div>
 <div class="panel decision">
 <div class="priorities">
 <fieldset>
@@ -118,11 +149,11 @@
 <tr><th scope="row">Saved quotes</th><td>3</td><td>3</td><td>5</td></tr>
 </tbody></table></details>
 </div>
-<p class="caption">Before committing to the winner, I ask an agent to find evidence against it and save the exact passages so I can check the sources.</p>
-</details>
+
+</div>
 </section>
 </main>
-<footer><b>Ismail Assoualma</b><a href="https://www.youtube.com/@rawbench">RawBench on YouTube ↗</a></footer>
+<footer class="wrap"><a class="brand" href="#top">Back to the third agent ↑</a><a href="https://github.com/smailsw">Ismail on GitHub ↗</a></footer>
 <script src="fare.js"></script>
 <script src="workflow.js"></script>
 <script src="benchmark.js"></script>

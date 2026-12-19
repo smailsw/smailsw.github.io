@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 620">
+<defs>
+  <pattern id="ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle r="1.6" cx="3" cy="3" fill="#132f2c"/></pattern>
+  <pattern id="slot" width="12" height="20" patternUnits="userSpaceOnUse"><rect x="1" width="6" height="20" rx="3" fill="#15362f"/></pattern>
+  <path id="shine" d="M0 -26C2 -7 6 -2 22 0 6 2 2 7 0 26 -2 7 -6 2 -22 0 -6 -2 -2 -7 0 -26" fill="#ed582e" stroke="none"/>
+  <g id="dial" stroke="#142f2c" stroke-width="4">
+    <circle r="29" fill="#153632"/><circle cx="-3" cy="-4" r="27" fill="#fdf0c9"/>
+    <path d="M-3 -26v15" stroke-width="6"/>
+  </g>
+</defs>
+<g stroke="#142f2c" stroke-linejoin="round" stroke-linecap="round" stroke-width="6">
+  <path fill="url(#ink)" stroke="none" d="M39 574 560 393 756 473 630 603H60z"/>
+  <path fill="none" stroke-width="12" d="M650 337C783 312 746 474 620 431S355 432 508 476 770 456 719 396M97 373C4 371 9 486 105 512"/>
+  <path fill="none" stroke="#598675" stroke-width="3" d="M650 334C783 309 746 471 620 428S355 429 508 473 770 453 719 393M97 370C4 368 9 483 105 509"/>
+  <path d="M133 404v66h452l82 -41v-87" fill="#28483e"/>
+  <path d="M104 67 207 25Q219 20 237 20h389Q687 20 687 79v279Q687 377 665 387L574 435 113 96Z" fill="#689987"/>
+  <path d="M104 67 207 25Q219 20 237 20h389Q670 20 682 54L583 99Z" fill="#f6e9bf"/>
+  <path d="M599 115 686 75V358Q686 377 665 387L574 435Z" fill="url(#ink)" stroke="none" opacity=".6"/>
+  <path d="M630 135v91m15 -98v91m15 -98v91" stroke-width="8"/>
+  <rect x="80" y="62" width="535" height="379" rx="48" fill="#ffefc9"/>
+  <rect x="94" y="77" width="506" height="348" rx="37" fill="#d2c8a4" stroke="none"/>
+  <path d="M95 376V121Q95 77 139 77H554Q600 77 600 129V371L575 396H123Z" fill="#fae6bc" stroke="none"/>
+  <rect x="110" y="91" width="408" height="318" rx="44" fill="#65927e"/>
+  <rect x="123" y="105" width="382" height="291" rx="38" fill="#0b3330"/>
+  <path d="M142 166v-21q0 -22 26 -22h47" stroke="#50766a" stroke-width="6" fill="none"/>
+  <path fill="url(#slot)" stroke="none" d="M539 100h52v80h-52Z"/>
+  <use xlink:href="#dial" transform="translate(562 227) rotate(-36)"/>
+  <use xlink:href="#dial" transform="translate(562 305) rotate(57)"/>
+  <rect x="534" y="355" width="55" height="36" rx="7" fill="#153632"/>
+  <circle cx="550" cy="373" r="7" stroke="none" fill="#ff6338"/>
+  <path d="M566 373h11" stroke="#ace4b8" stroke-width="4"/>
+  <path fill="#6ea08e" d="M84 472 142 446H655Q671 446 671 465V545Q671 553 657 560L609 587H91Z"/>
+  <path fill="#24544a" d="M577 488 670 458v84q0 13 -15 19l-50 27H130Z"/>
+  <rect x="67" y="474" width="554" height="114" rx="19" fill="#a79f82"/>
+  <rect x="67" y="466" width="554" height="108" rx="19" fill="#ffecc2"/>
+  <use xlink:href="#shine" x="52" y="60"/><use xlink:href="#shine" transform="translate(23 96) scale(.54)"/>
+  <use xlink:href="#shine" transform="translate(728 271) scale(.85)"/>
+</g>
+</svg>
