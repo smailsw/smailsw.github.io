@@ -52,7 +52,7 @@ const results = [
 
 const model = document.querySelector('#model');
 const task = document.querySelector('#task');
-const bars = document.querySelectorAll('.bar');
+const bars = document.querySelectorAll('#result .bar');
 
 function updateChart() {
   const run = results[model.value];

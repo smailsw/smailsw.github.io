@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-labelledby="title">
+<title id="title">TrajetMaroc · A grand taxi from Mohammed V Airport to Casablanca at sunset. Six passengers, one fare.</title>
+<defs>
+  <clipPath id="crop"><path d="M22 0H1418Q1440 0 1440 22V167a23 23 0 0 0 0 46V358Q1440 380 1418 380H22Q0 380 0 358V213a23 23 0 0 0 0-46V22Q0 0 22 0Z"/></clipPath>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#086965"/><stop offset=".76" stop-color="#93c9ac"/><stop offset="1" stop-color="#ffcb80"/></linearGradient>
+  <g id="palm" fill="#093c3e">
+    <path d="M-9 2Q12 -98 0 -156L5 -156Q19 -83 5 2Z"/>
+    <path d="M2 -154q-41 -69 -86 -14 44 -18 86 14 -53 -33 -67 29 25 -24 67 -29 -39 2 -34 52 7 -26 34 -52 35 -39 81 -16 -41 -53 -81 16 44 -29 63 28 -29 -24 -63 -28 35 12 30 57 -16 -40 -30 -57 -25 -46 -2 -73 13 32 2 73"/>
+  </g>
+  <g id="wheel">
+    <circle r="39" fill="#072329"/><circle r="25" fill="#abc9b4"/><circle r="19" fill="#2a5355"/><circle r="13" fill="#f4edcc"/><circle r="6" fill="#315156"/>
+  </g>
+  <g id="window"><path d="M0 0h8v14H0Z" fill="#fce7b0"/></g>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .road{animation:drive 2s linear infinite}
+  .cab{animation:ride 2s ease-in-out infinite}
+}
+@keyframes drive{to{stroke-dashoffset:180}}
+@keyframes ride{50%{transform:translateY(-2px)}}
+</style>
+<g clip-path="url(#crop)">
+  <rect width="920" height="380" fill="url(#sky)"/>
+  <circle cx="633" cy="144" r="106" fill="#ffb65f"/>
+  <path d="M0 136H328M496 117H629M700 98h105M434 80h132" stroke="#fff0c1" stroke-width="5" opacity=".5" stroke-linecap="round"/>
+  <path d="M55 72h64l60 -36h14l-30 36h57q20 0 29 9H78L60 60h7l16 12M141 81l26 24h11l-16 -24" fill="#faf3d7"/>
+  <g fill="#ca7952">
+    <path d="M0 245v-51h44v-31h75v16h68v-42h41v49h75v-24h87v34h68v-25h81v-11h104v16h43v-39h86v34h117v77Z"/>
+    <path d="M516 204v-99h34v99m-36 -99h38v-6h-38zm10 -7V75h18v23zm7 -23v-24h4v24z"/>
+    <circle cx="533" cy="59" r="5"/>
+  </g>
+  <path d="M0 262v-52h84v-23h66v31h177v-24h92v26h150v-13h80v-15h79v-32h61v40h106v62" fill="#28645e"/>
+  <g><use xlink:href="#window" x="36" y="222"/><use xlink:href="#window" x="58" y="222"/><use xlink:href="#window" x="102" y="222"/><use xlink:href="#window" x="123" y="222"/><use xlink:href="#window" x="667" y="222"/><use xlink:href="#window" x="689" y="222"/><use xlink:href="#window" x="746" y="222"/><use xlink:href="#window" x="767" y="222"/><use xlink:href="#window" x="820" y="222"/><use xlink:href="#window" x="842" y="222"/></g>
+  <use xlink:href="#palm" transform="translate(735 282) scale(1.12)"/>
+  <use xlink:href="#palm" transform="translate(795 286) scale(.68)"/>
+  <use xlink:href="#palm" transform="translate(113 287) scale(.7)"/>
+  <path fill="#0b3c3d" d="M0 250h890v130H0z"/>
+  <path stroke="#ade7c5" stroke-width="5" d="M0 270H900"/>
+  <path class="road" stroke="#f4c478" stroke-width="6" stroke-dasharray="98 82" d="M0 353H890"/>
+  <ellipse cx="434" cy="318" rx="284" ry="10" fill="#06242b"/>
+  <g class="cab" stroke="#082b2d" stroke-width="5" stroke-linejoin="round">
+    <path fill="#fff4d5" d="M179 284l3 -95 17 -66q3 -11 22 -11h232q33 0 55 19l93 76 72 12q29 7 30 34l4 33 -43 7H201Z"/>
+    <path fill="#124747" d="M204 202l15 -73h65v76zM299 129h106v79H299Z M420 129h35q22 0 40 16l76 63H420Z"/>
+    <path fill="#498577" stroke="none" d="M210 199l14 -65h41l-29 66zm95 4 40 -69h27l-40 69zm121 -68h30l45 68h-42z"/>
+    <path stroke-width="2" fill="none" d="M412 115v161M291 115v111l26 50m251 -65 -23 65"/>
+    <path d="M181 247h519" stroke="#169681" stroke-width="12"/>
+    <path d="M193 273h494" stroke-width="4"/>
+    <path fill="#faaa52" d="M368 111l5 -26h61l6 26z"/>
+    <text x="405" y="105" stroke="none" fill="#092a2b" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold">TAXI</text>
+    <path stroke-linecap="round" d="M324 224h18m87 0h18"/>
+    <path d="M182 197h15v52h-15z" fill="#e07540"/>
+    <path d="M676 231h25v19h-25z" fill="#ffd56d"/>
+    <path d="M174 271h49v18h-49zm492 -2h46v18h-46z" fill="#799d93"/>
+  </g>
+  <use xlink:href="#wheel" x="267" y="282"/><use xlink:href="#wheel" x="607" y="282"/>
+  <path d="M860 0h580v380H860z" fill="#f7efd7"/>
+  <path stroke="#136462" stroke-width="3" stroke-dasharray="8 10" d="M884 0v380"/>
+  <g fill="#0b3636" font-family="Arial,sans-serif">
+    <text x="935" y="78" font-size="28" letter-spacing="4" font-weight="bold">CASABLANCA · CMN</text>
+    <text x="930" y="174" font-weight="bold" font-size="76" letter-spacing="-3">TrajetMaroc</text>
+    <path d="M937 205h425" stroke="#588379" stroke-width="2"/>
+    <text x="934" y="263" font-size="37">Six passengers.</text>
+    <text x="934" y="319" font-size="46" font-weight="bold" fill="#09685c">One grand taxi.</text>
+  </g>
+</g>
+</svg>
