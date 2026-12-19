@@ -9,13 +9,13 @@
 </head>
 <body>
 <header><a class="brand" href="#top"><img width="42" height="42" src="ismail.jpg" alt="">Ismail Assoualma</a>
-<nav aria-label="Main"><a href="#tools">Tools</a><a href="#rawbench">RawBench</a><a href="https://github.com/smailsw">GitHub ↗</a></nav></header>
+<nav aria-label="Main"><a href="#workflow">Workflow</a><a href="#experiment">Benchmark</a><a href="#rawbench">RawBench</a><a href="https://github.com/smailsw">GitHub ↗</a></nav></header>
 <main id="top">
 <section class="hero">
 <div><small>Full-stack developer &nbsp; / &nbsp; Morocco</small>
-<h1>What can we leave<br> to <em>code?</em></h1>
-<p>I’m Ismail. I build tools for AI agents and run experiments to see where a model helps, where it makes mistakes and what it costs.</p>
-<a class="button" href="#experiment">Explore the benchmark ↓</a></div>
+<h1>What can I<br> <em>reuse?</em></h1>
+<p>I’m Ismail. I build tools for AI agents. When an agent keeps solving the same problem, I turn the solution into a script the next agent can call.</p>
+<a class="button" href="#workflow">Weigh the options ↓</a></div>
 <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-245 -245 490 490">
 <defs>
   <radialGradient id="halo"><stop stop-color="#126058"/><stop offset="1" stop-color="#082427" stop-opacity="0"/></radialGradient>
@@ -52,8 +52,51 @@
 </g>
 <circle r="6" fill="#ffbc79"/>
 </svg></section>
+<section id="workflow">
+<small>01 &nbsp; / &nbsp; How I work with AI</small>
+<h2>What should I build first?</h2>
+<p>Imagine we’re building a research tool. Users want price alerts, I can ship an export quickly, and I already have code for saving quotes. Move the sliders to decide what gets built first. The scores are illustrative.</p>
+<div class="panel decision">
+<div class="priorities">
+<fieldset>
+<legend>Set your priorities</legend>
+<label>User demand <span>5 / 5</span><input type="range" min="1" max="5" value="5" aria-label="User demand"></label>
+<label>Speed to build <span>2 / 5</span><input type="range" min="1" max="5" value="2" aria-label="Speed to build"></label>
+<label>Code I can reuse <span>1 / 5</span><input type="range" min="1" max="5" value="1" aria-label="Code I can reuse"></label>
+</fieldset>
+<div class="ranking">
+<h3>Weighted scores</h3>
+<div class="bar leader"><div><span>Price alerts</span><b>80%</b></div><div class="track"><i style="width:80%"></i></div></div>
+<div class="bar"><div><span>Report export</span><b>67.5%</b></div><div class="track"><i style="width:67.5%"></i></div></div>
+<div class="bar"><div><span>Saved quotes</span><b>65%</b></div><div class="track"><i style="width:65%"></i></div></div>
+</div>
+</div>
+<noscript><p>Enable JavaScript to adjust the example. The starting weights and scores are shown here.</p></noscript>
+<div class="verdict" aria-live="polite" aria-atomic="true">
+<h3>Price alerts come first.</h3>
+<p>Before building a scheduler, I’d send a few alerts by hand. Does anyone act on them?</p>
+</div>
+<details><summary>How I scored this example</summary>
+<p>These are illustrative ratings out of five. Multiply each rating by its weight, add the results and divide by the best possible total. The percentage shows how well a feature fits your priorities.</p>
+<table><thead><tr><th scope="col">Feature</th><th scope="col">Demand</th><th scope="col">Speed</th><th scope="col">Reuse</th></tr></thead>
+<tbody>
+<tr><th scope="row">Price alerts</th><td>5</td><td>2</td><td>3</td></tr>
+<tr><th scope="row">Report export</th><td>3</td><td>5</td><td>2</td></tr>
+<tr><th scope="row">Saved quotes</th><td>3</td><td>3</td><td>5</td></tr>
+</tbody></table></details>
+</div>
+<p class="caption">Before committing to the winner, I ask an agent to find evidence against it and save the exact passages so I can check the sources.</p>
+<h3>From a decision to a working feature</h3>
+<div class="steps">
+<article><small>Learn</small><h4>Trace one request.</h4><p>If the architecture is new to me, I ask AI to follow one click through the system. Show me the files, the data and the first place it could fail.</p></article>
+<article><small>Plan</small><h4>Give each phase a finish line.</h4><p>I ask a frontier model for a detailed plan. Each phase names the code I can reuse, the smallest change and a test that proves it works.</p></article>
+<article><small>Build</small><h4>Hand off one phase.</h4><p>Other models implement the plan, one piece at a time. For a bug fix, I want the failing test first. I check the result before moving on.</p></article>
+<article><small>Reuse</small><h4>Leave a tool behind.</h4><p>If agents keep doing the same predictable work, I turn it into a shared script. The next project can call it on day one.</p></article>
+</div>
+<details><summary>Try the prompt I’d use to learn a new codebase</summary><blockquote>Trace one real request through this project. Show me only the files I need for this change. Where does the data enter, where does it change, and where is it saved? Point to an existing feature I can reuse. Then ask me one question that checks whether I understand the trade-off.</blockquote></details>
+</section>
 <section id="experiment">
-<small>01 &nbsp; / &nbsp; SlimAgent</small>
+<small>02 &nbsp; / &nbsp; SlimAgent</small>
 <h2>Let the model pick the rows.</h2>
 <p>Why pay a model to copy a record your program already has? SlimAgent packs the data into a compact format. The model replies with short IDs and Python restores the original records.</p>
 <div class="panel">
@@ -73,28 +116,24 @@
 <div class="links"><a href="https://github.com/smailsw/slimagent">Get SlimAgent ↗</a><a href="https://github.com/smailsw/slimagent/blob/main/METHODOLOGY.md#5-end-to-end-validation">Read the methodology ↗</a></div>
 </section>
 <section id="tools">
-<small>02 &nbsp; / &nbsp; Local AI</small>
+<small>03 &nbsp; / &nbsp; Local AI</small>
 <h2>What can my agent see?</h2>
 <div class="two">
 <article><h3>OpenClaw Local Shield</h3><p>Can the agent reach my home folder? Is its gateway exposed? I built a Docker configuration checker for OpenClaw and Ollama.</p><a href="https://github.com/RawBench/openclaw-local-shield">Inspect the checks ↗</a></article>
 <article><h3>Claude Ollama Doctor</h3><p>A model can support a long context while the local setup gives it just 4K tokens. This CLI checks the effective context, tool support and GPU residency.</p><a href="https://github.com/RawBench/claude-ollama-doctor">Open the diagnostic tool ↗</a></article>
 </div></section>
 <section id="rawbench">
-<small>03 &nbsp; / &nbsp; RawBench</small>
-<h2>The test I had to run again.</h2>
-<p>I compared three ways for Claude Code to read documentation. One run showed a 3× gap in token use. Across the passing runs, the averages were 71.8k, 72.2k and 79.5k tokens. That’s the kind of result I want to see before I change my workflow.</p>
+<small>04 &nbsp; / &nbsp; RawBench</small>
+<h2>The 3× gap that disappeared.</h2>
+<p>I compared three ways for Claude Code to read documentation. One run showed a 3× gap in token use. Across the passing runs, the averages were 71.8k, 72.2k and 79.5k tokens.</p>
 <a class="episode" href="https://www.youtube.com/watch?v=-xjdjWtSGOY"><span>MCP</span>The 3× MCP token gap that disappeared on repeat runs<b aria-hidden="true">↗</b></a>
 <a class="episode" href="https://www.youtube.com/watch?v=FmIE9HJAS7g"><span>Local models</span>Why Claude Code only saw 4K tokens with Ollama<b aria-hidden="true">↗</b></a>
 <a class="episode" href="https://www.youtube.com/watch?v=_aauar91em0"><span>OpenClaw</span>Three OpenClaw settings worth checking<b aria-hidden="true">↗</b></a>
 <a class="episode" href="https://www.youtube.com/watch?v=a6RB6Fmw9wI"><span>Git</span>Keeping parallel coding agents off the same branch<b aria-hidden="true">↗</b></a>
 </section>
-<section>
-<small>04 &nbsp; / &nbsp; My research workflow</small>
-<h2>What would change my mind?</h2>
-<p>Before building a product, I ask an agent to look for reasons the idea could fail. I keep the source passage next to each claim, separate observations from guesses and pick the cheapest test that could change my decision.</p>
-<details><summary>Try my research prompt</summary><blockquote>Take one product idea and one audience. Find a first-hand complaint, an existing workaround and evidence that someone already pays for a solution. Link each claim to an exact passage. What contradicts the idea? What is still unknown? Propose one small test and decide in advance what result would make you stop.</blockquote></details></section>
 </main>
 <footer><b>Ismail Assoualma</b><a href="https://www.youtube.com/@rawbench">RawBench on YouTube ↗</a></footer>
+<script src="workflow.js"></script>
 <script src="benchmark.js"></script>
 </body>
 </html>
